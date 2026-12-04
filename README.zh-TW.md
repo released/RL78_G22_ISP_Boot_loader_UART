@@ -39,7 +39,10 @@ App release／IRQ 修改由配對的 [App 工程](https://github.com/released/RL
 
 ## Smart Configurator
 
-從 CS+ Smart Configurator 節點開啟此工程的同名 `.scfg`。修改後執行 **Generate Code**，再 **Rebuild**，或使用下列選用的 PowerShell 入口。Xmodem 使用 UART peripherals，UART0 仍為獨立文字 Log。
+- 從 CS+ Smart Configurator 節點開啟此工程的同名 `.scfg`。
+- 修改後執行 **Generate Code**，再於 CS+ 執行 **Rebuild**。
+- 下列命令列建置為選用入口。
+- Framed UART 更新使用 UART1。UART0 僅傳送診斷 Log。
 
 - Pre-build 檢查 MCU、腳位、時脈、serial contract 與實際產生的暫存器值。
 - 檢查後產生此專案的 `sc_peripheral_config.generated.h`，供 runtime 初始化。此 header 是輸出，不是手動編輯的輸入。
